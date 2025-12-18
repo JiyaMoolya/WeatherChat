@@ -1,0 +1,16 @@
+IMPORTANT: API Keys Required
+
+The backend server requires API keys to function. Please edit the .env file in the backend directory and add your actual API keys:
+
+1. Open backend/.env file
+2. Replace the placeholder values with your actual API keys:
+
+   OPENROUTER_API_KEY=your_actual_openrouter_api_key
+   OPENWEATHER_API_KEY=your_actual_openweather_api_key
+
+3. Get your API keys from:
+   - OpenRouter: https://openrouter.ai/
+   - OpenWeatherMap: https://openweathermap.org/api
+
+4. After adding the keys, restart the backend server.
+
